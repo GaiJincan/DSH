@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Voice input: stop on pause",
+    "description": "Replaces the composer microphone with pause-to-finish dictation: click once, speak, and after about 3 seconds of silence the recording stops, the local SenseVoice recognizer of the Voice input plugin transcribes it, the text is inserted into the draft, and the message is sent automatically. When the agent asks you a question (ask_user_question) or requests approval, a second microphone appears in the session header: say an option label, \"the first one\", or a free-form answer, or say \"allow\" / \"reject\" for an approval, and it submits after a pause. In Settings → General you can change the pause length (1.5–5 s), whether a pause ends the recording, and whether the transcript is sent automatically. Recognition still comes from the Voice input plugin; disabling this plugin restores the click-to-start, click-to-stop control.",
+    "detail": "docs/DETAIL.md"
+  }
+}

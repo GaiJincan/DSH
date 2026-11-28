@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill Studio",
+    "description": "Open Skill Studio from the left sidebar to list every skill installed on this machine (built-in, user, marketplace), search and filter them, and edit a skill's SKILL.md frontmatter and body in place. Saving validates the format and keeps the previous version as a .bak snapshot; directories managed by the ANT marketplace or the dws CLI appear read-only and cannot be saved or deleted. Writes stay inside the skill roots the local provider itself reads ($DSH_HOME/skills, ~/.agents/skills) and are sent nowhere else. Turning the plugin off removes the entry only and leaves every skill file untouched."
+  }
+}

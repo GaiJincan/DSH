@@ -1,0 +1,4 @@
+# 只在这里挂载一次；profile 层不要再 insert 同名 id，否则行会变成 unaddressable。
+- insert:
+    - id: dsh-native-notify
+      name: dsh-native-notify

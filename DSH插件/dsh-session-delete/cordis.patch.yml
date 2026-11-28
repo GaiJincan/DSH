@@ -1,0 +1,16 @@
+# ============================================================================
+# dsh-session-delete —— DSH bundle patch
+# ============================================================================
+# 本文件**故意保持为空数组**：插件行的挂载声明只放在 profile 补丁里
+# （~/.dsh/profiles/desktop/cordis.patch.yml 末尾的 `- insert:` 段）。
+#
+# 为什么不在这里也 insert 一遍：
+#   两处 insert 同一个 id（`dsh-session-delete`）会让这一行失去唯一的补丁目标，
+#   插件管理器会报 `unaddressable`，GUI 里的开关和 `plugin_manager` 的
+#   set_plugin / remove_bundle 全部失效（remove 还会报 `bundle-in-use`）。
+#   实测：只保留 profile 一侧的 insert，行照常挂载，且恢复可管理。
+#
+# 安装步骤见 README.md：加依赖 → 在 profile 补丁里 insert → 重启 DSH。
+# ============================================================================
+
+[]

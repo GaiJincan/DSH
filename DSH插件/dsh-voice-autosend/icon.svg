@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Microphone that stops recording automatically">
+  <defs>
+    <linearGradient id="vasMicCapsule" x1="14" y1="5.3" x2="22" y2="15.9" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4f9ed2"/>
+      <stop offset="1" stop-color="#20648f"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="5.3" width="8" height="10.6" rx="4" fill="url(#vasMicCapsule)"/>
+  <path d="M11.2 13.9v1.6a6.8 6.8 0 0 0 13.6 0v-1.6" fill="none" stroke="#20648f" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="15.2" y="24.6" width="5.6" height="5.6" rx="1.5" fill="#dc9433"/>
+</svg>

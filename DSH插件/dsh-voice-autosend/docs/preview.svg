@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Composer microphone capturing speech, pausing at silence, then sending the transcribed message">
+  <defs>
+    <linearGradient id="vasPreviewMicDot" x1="66" y1="187" x2="104" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4f9ed2"/>
+      <stop offset="1" stop-color="#20648f"/>
+    </linearGradient>
+    <linearGradient id="vasPreviewSendBtn" x1="536" y1="187" x2="574" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4f9ed2"/>
+      <stop offset="1" stop-color="#20648f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- earlier message in the conversation, ghosted for context -->
+  <g fill="#5a7d92" stroke="#5a7d92" stroke-width="2">
+    <rect x="52" y="64" width="216" height="72" rx="16" fill-opacity="0.07" stroke-opacity="0.22"/>
+  </g>
+  <g fill="#5a7d92" fill-opacity="0.16">
+    <rect x="72" y="82" width="130" height="9" rx="4.5"/>
+    <rect x="72" y="99" width="88" height="9" rx="4.5"/>
+  </g>
+
+  <!-- composer bar -->
+  <rect x="52" y="172" width="536" height="68" rx="18" fill="#5a7d92" fill-opacity="0.09" stroke="#5a7d92" stroke-opacity="0.45" stroke-width="2"/>
+
+  <!-- beat 1: microphone button -->
+  <circle cx="85" cy="206" r="19" fill="url(#vasPreviewMicDot)"/>
+  <rect x="81.5" y="197.5" width="7" height="10" rx="3.5" fill="#ffffff"/>
+  <path d="M77 203.5v1.5a8 8 0 0 0 16 0v-1.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- beat 1: captured speech -->
+  <g fill="#3f8fbd">
+    <rect x="128" y="196" width="6" height="20" rx="3" opacity="0.9"/>
+    <rect x="142" y="186" width="6" height="40" rx="3" opacity="0.9"/>
+    <rect x="156" y="199" width="6" height="14" rx="3" opacity="0.85"/>
+    <rect x="170" y="182" width="6" height="48" rx="3" opacity="0.85"/>
+    <rect x="184" y="193" width="6" height="26" rx="3" opacity="0.8"/>
+    <rect x="198" y="188" width="6" height="36" rx="3" opacity="0.72"/>
+    <rect x="212" y="200" width="6" height="12" rx="3" opacity="0.6"/>
+    <rect x="226" y="196" width="6" height="20" rx="3" opacity="0.48"/>
+    <rect x="240" y="202.5" width="6" height="7" rx="3" opacity="0.3"/>
+    <rect x="254" y="204.5" width="6" height="3" rx="1.5" opacity="0.18"/>
+  </g>
+
+  <!-- beat 2: silence stretches out, then recording stops by itself -->
+  <path d="M270 206h104" fill="none" stroke="#7f9aab" stroke-width="2.4" stroke-dasharray="1.5 7" stroke-linecap="round" opacity="0.75"/>
+  <rect x="388" y="194" width="24" height="24" rx="7.5" fill="#dc9433"/>
+
+  <!-- beat 3: transcribed text inserted into the draft -->
+  <g fill="#3f8fbd" fill-opacity="0.6">
+    <rect x="432" y="195" width="88" height="8" rx="4"/>
+    <rect x="432" y="209" width="56" height="8" rx="4"/>
+  </g>
+
+  <!-- send button -->
+  <rect x="536" y="187" width="38" height="38" rx="12" fill="url(#vasPreviewSendBtn)"/>
+  <path d="m22 2-7 20-4-9-9-4Z" fill="#ffffff" transform="translate(543.6 194.6) scale(0.95)"/>
+
+  <!-- the message leaves the composer for the conversation -->
+  <path d="M555 168v-20" fill="none" stroke="#7f9aab" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round" opacity="0.8"/>
+  <path d="m549.5 152.5 5.5-5.5 5.5 5.5" fill="none" stroke="#7f9aab" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+
+  <!-- sent message bubble -->
+  <rect x="456" y="64" width="132" height="72" rx="16" fill="#5a7d92" fill-opacity="0.1" stroke="#5a7d92" stroke-opacity="0.45" stroke-width="2"/>
+  <g fill="#4d7d99" fill-opacity="0.55">
+    <rect x="476" y="82" width="82" height="8" rx="4"/>
+    <rect x="476" y="98" width="58" height="8" rx="4"/>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+# 浏览器侧控制台入口；本插件不做宿主侧工作，宿主这里只留一个空 apply。
+- insert:
+    - id: dsh-voice-autosend
+      name: dsh-voice-autosend

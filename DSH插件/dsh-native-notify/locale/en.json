@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Desktop notifications",
+    "description": "Sends a native macOS notification with the system sound when a turn finishes, DSH waits for your approval or answer, or a background job completes. In Settings → General, choose when to notify (Always / Background only / Off) and what to notify about (turns / pending input / background jobs).",
+    "detail": "docs/DETAIL.md"
+  }
+}

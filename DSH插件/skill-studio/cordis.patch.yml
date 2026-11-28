@@ -1,0 +1,6 @@
+# Skill Studio: a Host Remote service and a Settings page that lists every
+# installed skill and edits its SKILL.md in place. The browser page is the only
+# caller; no model-facing tool is registered.
+- insert:
+    - id: skill-studio
+      name: '@local/skill-studio'
